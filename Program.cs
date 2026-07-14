@@ -44,6 +44,7 @@ public class Program
             {
                 case 1:
                     informacoesUser = CadastrarConta(dadosSalvos, linhaCSV, caminhoArquivo);
+                    dadosSalvos = File.ReadAllLines(caminhoArquivo);
                     opcaoCerta = true;
                     break;
 
@@ -192,7 +193,7 @@ public class Program
         string novoDado = $"{novoUser},{id},0,0,0";
         linhaCSV.Add(novoDado);
         File.AppendAllLines(caminhoArquivo, linhaCSV);
-        return (dadosSalvos.Length - 1);
+        return (dadosSalvos.Length);
     }
 
     //Método para logar uma nova conta de usuário
