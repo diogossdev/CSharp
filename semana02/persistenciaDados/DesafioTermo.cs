@@ -1,13 +1,14 @@
-﻿/*
-//Fazendo um teste com o joguinho do termo
+﻿//Fazendo um teste com o joguinho do termo
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text.RegularExpressions;
 
-public class Program
+namespace ProjetoDidi;
+
+public class DesafioTermo
 {
-    public static void Main()
+    public static void JogarTermo()
     {
         string arquivo = "termoArquivo.csv";
         string pasta = "SavesDoJogo";
@@ -380,4 +381,3 @@ public class Program
         dadosSalvos[informacoesUser] = $"{nomeUser},{idUser},{partidasJogadas},{partidasPerdidas},{partidasVencidas}";
     }
 }
-*/
