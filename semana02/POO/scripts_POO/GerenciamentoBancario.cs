@@ -1,4 +1,5 @@
-﻿//script do desafio do gerenciamento bancário
+﻿/*
+//script do desafio do gerenciamento bancário
 using System;
 
 namespace ProjetoDidi;
@@ -179,3 +180,4 @@ public class Program
         Console.WriteLine("\n\nPrograma encerrado!!");
     }
 }
+*/
