@@ -8,6 +8,6 @@ public class Program
     public static void Main()
     {
         //método que fará o controle de tudo logo abaixo:
-        
+        ScriptLoja.Iniciar();
     }
 }

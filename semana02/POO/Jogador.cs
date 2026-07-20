@@ -4,7 +4,7 @@ using System.Text;
 
 namespace ProjetoDidi;
 
-public class Jogador
+public class Jogador_Teste
 {
     //campos privados
     private int _nivelAtual = 1;
